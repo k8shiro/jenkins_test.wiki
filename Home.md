@@ -1,1 +1,2 @@
-Welcome to the jenkins_test wiki!
+Welcome to the jenkins_test wiki!  
+[[test]]
